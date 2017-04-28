@@ -12,6 +12,8 @@
 * easy_install - package managers
 
 ***
+## Interactive shell
+* IPython/Jupyter - web notebook with interactive python shell
 
 ## Command line
 * argparse - arg parsing module
